@@ -406,7 +406,7 @@ const handleBookNow = (type: string) => {
   <div className="absolute top-28 md:top-32 md:left-56 -left-12  z-30 text-center md:text-left w-full md:w-auto">
     <h1
       style={{ fontFamily: '"Monrovia Modern Serif", serif' }}
-      className="text-4xl md:text-7xl font-normal text-[#1a1a1a]"
+      className="text-4xl ms-16 md:text-7xl font-normal text-[#1a1a1a]"
     >
       {roomheader}
     </h1>
